@@ -148,10 +148,6 @@ https://www.sternfahrtplaner.de/?comparison=ce4e62a5-3b73-4fa1-80e3-d66d687c2439
 - `testdata`: Example Gpx files
 - `website`: React 19, TypeScript, Redux Toolkit, and Vite frontend
 
-## German naming sketch
-
-![Sketch](./docs/images/germanSketch.svg)
-
 ## Acknowledgement
 
 This tool would not be possible without external services which ease the creation of GPX files or retrieval of geo-data.
@@ -203,7 +199,7 @@ zeigte sich, dass es auch für kleinere Fahrraddemonstrationen hilfreich ist.
 Daher gibt es jetzt zwei Planungsarten: eine einfache „Linie“ und einen
 komplexeren „Baum“.
 
-![Skizze](./docs/images/englishSketch.svg)
+![Skizze](./docs/images/germanSketch.svg)
 
 ### Allgemeine Funktionen
 
@@ -373,10 +369,6 @@ https://www.sternfahrtplaner.de/?comparison=ce4e62a5-3b73-4fa1-80e3-d66d687c2439
 - `server`: Express/TypeScript-Server für die Speicherung von `plans/*.json`
 - `testdata`: Beispiel-GPX-Dateien
 - `website`: React- und Vite-Projekt
-
-## Deutsche Namensskizze
-
-![Skizze](./docs/images/germanSketch.svg)
 
 ## Danksagung
 
